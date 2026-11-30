@@ -13,3 +13,4 @@ streamlit
 numpy
 scikit-learn
 matplotlib
+streamlit>=1.40.0
